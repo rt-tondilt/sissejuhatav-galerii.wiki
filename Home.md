@@ -11,7 +11,7 @@ Seega pole meil asju nagu:
 * Hero image.
 * Küpsiste küsimus.
 * Mõtetud pildid rakettidest, pusledest, hammasratastest, haamritest, pilvedest, "</>" jne.
-* Pildid naeratavatest mitmekesise kultuuritaustaga inimestest, kes on asjaga absoluutselt mitteseotud tegelikkult modellid. 
+* Pildid naeratavatest mitmekesise kultuuritaustaga inimestest, kes on tegelikult asjaga absoluutselt mitteseotud modellid. 
 
 ## HTML
 
