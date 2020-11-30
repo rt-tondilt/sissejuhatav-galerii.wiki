@@ -1,6 +1,6 @@
 # Sisse juhatav galerii on kodutöö aines sissejuhatus erialasse.
 
-See on veebileht, mis võimaldab vaadata pildigaleriisid. Praegu on kaks eri disainiga lehte. Ühek lehel näidatakse pilte ülevalt alla järejest ja teisel tabelina.
+See on veebileht, mis võimaldab vaadata pildigaleriisid. Praegu on kaks eri disainiga lehte. Ühel lehel näidatakse pilte ülevalt alla järejest ja teisel tabelina.
 
 ## Disain.
 
@@ -11,7 +11,9 @@ Seega pole meil asju nagu:
 * Hero image.
 * Küpsiste küsimus.
 * Mõtetud pildid rakettidest, pusledest, hammasratastest, haamritest, pilvedest, "</>" jne.
-* Pildid naeratavatest mitmekesise kultuuritaustaga inimestest, kes on tegelikult asjaga absoluutselt mitteseotud modellid. 
+* Pildid naeratavatest mitmekesise kultuuritaustaga inimestest, kes on tegelikult asjaga absoluutselt mitteseotud modellid.
+
+Paraku on meil mõttetud animatsioonid ja ornamentika, mille eesmärk on leht viisakamalt ilsuamaks teha, teistest lehtedest erineda ja muuta leht keerulisemaks, et rohkem punkte saada.
 
 ## HTML
 
