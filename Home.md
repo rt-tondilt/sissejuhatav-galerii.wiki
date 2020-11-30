@@ -2,6 +2,17 @@
 
 See on veebileht, mis võimaldab vaadata pildigaleriisid. Praegu on kaks eri disainiga lehte. Ühek lehel näidatakse pilte ülevalt alla järejest ja teisel tabelina.
 
+## Disain.
+
+Üldiselt lähtusime lehe tegemisel printsiibist, et leht peab olema toimiv, mõistlik välja nägema ja midagi erilist (mõttetut) pole vaja.
+
+Seega pole meil asju nagu:
+* Parallaks kerimine.
+* Hero image.
+* Küpsiste küsimus.
+* Mõtetud pildid rakettidest, pusledest, hammasratastest, haamritest, pilvedest, "</>" jne.
+* Pildid naeratavatest mitmekesise kultuuritaustaga inimestest, kes on asjaga absoluutselt mitteseotud tegelikkult modellid. 
+
 ## HTML
 
 Kasutame lehe struktureerimiseks semantilist HTML-i nagu `<header>` ja `<main>`.
