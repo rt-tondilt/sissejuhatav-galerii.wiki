@@ -2,6 +2,18 @@
 
 See on veebileht, mis võimaldab vaadata pildigaleriisid. Praegu on kaks eri disainiga lehte. Ühel lehel näidatakse pilte ülevalt alla järejest ja teisel tabelina.
 
+## Vaata
+
+Lehed on kättesaadavad aadressitel
+
+http://www.kommentaarid.ee/sissejuhatuse-projekt (Ülevalt alla galerii.)
+http://www.kommentaarid.ee/sissejuhatuse-projekt2 (Tabeliga)
+
+
+## Probleemid
+
+Lehed pole omavahel lingitud.
+
 ## Disain.
 
 Üldiselt lähtusime lehe tegemisel printsiibist, et leht peab olema toimiv, mõistlik välja nägema ja midagi erilist (mõttetut) pole vaja.
@@ -21,10 +33,10 @@ Kasutame lehe struktureerimiseks semantilist HTML-i nagu `<header>` ja `<main>`.
 
 ## CSS
 
-Pealehel näitame pilte ülevalt alla lihtsalt järjest.
+Pealehel näitame pilte ülevalt alla lihtsalt järjest. Pealehe päisel on ornamendiline animatsioon, mis asub päise taga kasutades `z-index`it.
 
 Teisel lehel saab pilte vaadata tabelis. Tabel on tegelikult CSS-i `grid`, kuna DOM-i struktuuri mõttes pole tegu tabeliga.
-Tabelivaade teisel lehel toetab väikeseid ekraane ja muudab CSS-i `@media` abil tulpade arvu (kasutades `grid-template-columns: repeat(X, 1fr) ;`). Kasutasin aritmeetikat, et teha kindlaks, mittu tulpa võiks mahtuda ja 
+Tabelivaade teisel lehel toetab väikeseid ekraane ja muudab CSS-i `@media` abil tulpade arvu (kasutades koodi `grid-template-columns: repeat(X, 1fr) ;`). Kasutasin aritmeetikat, et teha kindlaks, mittu tulpa võiks mahtuda ja kui laiad nad tuleksid.
 
 ## Javascript
 
