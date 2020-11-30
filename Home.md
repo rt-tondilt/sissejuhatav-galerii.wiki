@@ -10,6 +10,7 @@ http://www.kommentaarid.ee/sissejuhatuse-projekt (Ülevalt alla galerii.)
 
 http://www.kommentaarid.ee/sissejuhatuse-projekt2 (Tabeliga)
 
+Lehed tuli sinna ülesse laadimiseks ümber teha ja panna HTML-i failid `templates` kausta. Seetõttu pole leht enam kodu.ut.ee-ga ühilduv. Randol pole aimugi miks.
 
 ## Probleemid
 
