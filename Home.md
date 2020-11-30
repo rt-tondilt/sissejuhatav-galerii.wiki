@@ -13,7 +13,7 @@ Seega pole meil asju nagu:
 * Mõtetud pildid rakettidest, pusledest, hammasratastest, haamritest, pilvedest, "</>" jne.
 * Pildid naeratavatest mitmekesise kultuuritaustaga inimestest, kes on tegelikult asjaga absoluutselt mitteseotud modellid.
 
-Paraku on meil mõttetud animatsioonid ja ornamentika, mille eesmärk on leht viisakamalt ilsuamaks teha, teistest lehtedest erineda ja muuta leht keerulisemaks, et rohkem punkte saada.
+Paraku on meil mõttetud animatsioonid ja ornamentika, mille eesmärk on leht viisakamalt ilusamaks teha, teistest lehtedest erineda ja muuta leht keerulisemaks, et rohkem punkte saada.
 
 ## HTML
 
