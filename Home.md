@@ -27,6 +27,8 @@ TODO
 
 Javascriptiga on on tehtud index.html lehel asuv päise liikuv ornametnika. Kasutan `<canvas>` elementi, ja `setInterval` funktsiooni, et 10 korda sekundis uus pilt joonistada. `<canvas>` kasutab protseduurilist API-d mis on pms sama, mida kasutavad PostScript, Cairo ja SVG.
 
+JavaScripti animatsioonid on väga segaselt programmeeritud, sel teemal kommenteerib Rando Tõnso: "See võiks lehel enam vähem talutav välja näha. Kuna see pole lehe puhul oluline osa, siis ma ei viitsi seda koodi viimistleda. Öeldakse et: "Do not fix if it is not broken.""
+
 ## Muu
 
-Rando plaanis teha kasutajaliidese, millega saab pilte mitmesuguste kriteeriumite järgi filtreerida ja sorteerida, aga see on keerulisem asi mille jaoks oleks mõtekas kasutada raamistikke. Rando arvates on maailma parim raamistik purescript-concur-react, aga selle siin kasutamine oleks vist halb mõte.
+Rando plaanis teha kasutajaliidese, millega saab pilte mitmesuguste kriteeriumite järgi filtreerida ja sorteerida, aga see on keerulisem asi mille jaoks oleks mõtekas kasutada raamistikke. Rando arvates on maailma parim raamistik purescript-concur-react, aga selle siin kasutamine polnud lubatud. Kunagi kui Rando isiklik pildigalerii läheb liiga suureks ja ta on läbi lugenud kümneid blogipostitusi ja kasutusjuhendeid ja leiab, et ükski galeriitarkvara talle ei sobi, siis arendab ta seda lehte edasi.
