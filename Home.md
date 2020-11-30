@@ -12,6 +12,6 @@ TODO
 
 ## Javascript
 
-TODO
+Javascriptiga on on tehtud index.html lehel asuv päise liikuv ornametnika. Kasutan `<canvas>` elementi, ja `setInterval` funktsiooni, et 10 korda sekundis uus pilt joonistada. `<canvas>` kasutab protseduurilist API-d mis on pms sama, mida kasutavad PostScript, Cairo ja SVG.
 
 ## Muu
