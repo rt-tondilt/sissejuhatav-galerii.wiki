@@ -21,7 +21,10 @@ Kasutame lehe struktureerimiseks semantilist HTML-i nagu `<header>` ja `<main>`.
 
 ## CSS
 
-TODO
+Pealehel näitame pilte ülevalt alla lihtsalt järjest.
+
+Teisel lehel saab pilte vaadata tabelis. Tabel on tegelikult CSS-i `grid`, kuna DOM-i struktuuri mõttes pole tegu tabeliga.
+Tabelivaade teisel lehel toetab väikeseid ekraane ja muudab CSS-i `@media` abil tulpade arvu (kasutades `grid-template-columns: repeat(X, 1fr) ;`). Kasutasin aritmeetikat, et teha kindlaks, mittu tulpa võiks mahtuda ja 
 
 ## Javascript
 
