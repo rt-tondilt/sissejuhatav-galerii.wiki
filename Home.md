@@ -7,6 +7,7 @@ See on veebileht, mis võimaldab vaadata pildigaleriisid. Praegu on kaks eri dis
 Lehed on kättesaadavad aadressitel
 
 http://www.kommentaarid.ee/sissejuhatuse-projekt (Ülevalt alla galerii.)
+
 http://www.kommentaarid.ee/sissejuhatuse-projekt2 (Tabeliga)
 
 
